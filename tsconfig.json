@@ -1,0 +1,60 @@
+{
+  "compilerOptions": {
+    // Sets the base directory for resolving non-relative module names.
+    "baseUrl": "./",
+    // Specifies the ECMAScript target version as the latest.
+    "target": "ESNext",
+    // Specifies the built-in library files to be included in the compilation.
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    // Use the ESNext module system (ES modules).
+    "module": "ESNext",
+    // Skips type checking of declaration files for faster compilation.
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    // Use bundler-optimized module resolution, ideal for Vite/Webpack.
+    "moduleResolution": "Bundler",
+    // Allows importing .ts and .tsx files using file extensions.
+    "allowImportingTsExtensions": true,
+    // Ensures each file is treated as a self-contained module.
+    "isolatedModules": true,
+    // Forces TypeScript to treat all files as modules.
+    "moduleDetection": "force",
+    // Disables emitting output files, useful when using bundlers for compilation.
+    "noEmit": true,
+    // Uses the new JSX transform in React 17+ (automatic JSX runtime).
+    "jsx": "react-jsx",
+
+    /* Linting */
+    // Enables all strict type-checking options for safer, more accurate code.
+    "strict": true,
+    // Errors on variables declared but never used.
+    "noUnusedLocals": true,
+    // Errors on function parameters that are declared but never used.
+    "noUnusedParameters": true,
+    // Ensures cases in switch statements don't fall through to the next case.
+    "noFallthroughCasesInSwitch": true,
+    // Disallows implicit `any` type, ensuring explicit type declarations.
+    "noImplicitAny": true,
+    "types": ["vitest/globals"],
+
+    /* Paths */
+    "paths": {
+      "@/*": ["src/*"],
+      "@scenes": ["src/scenes"],
+      "@assets/*": ["src/assets/*"],
+      "@containers": ["src/containers"],
+      "@components": ["src/components"],
+      "@layouts": ["src/layouts"],
+      "@hooks": ["src/hooks"],
+      "@theme": ["src/theme"],
+      "@routes": ["src/routes"],
+      "@constants": ["src/constants"],
+      "@store": ["src/store"],
+      "@utils": ["src/utils"],
+      "@redux": ["src/redux"]
+    }
+  },
+  // Includes the `src` folder and Vite configuration for type checking.
+  "include": ["src", "vite.config.ts", "vitest.config.ts", "setup.ts"]
+}
